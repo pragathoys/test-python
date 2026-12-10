@@ -1,2 +1,2 @@
-def myname(name: str) -> None:
-    print(f"My name is {name}")
+def myname(name: str) -> str:
+    return f"My name is {name}"

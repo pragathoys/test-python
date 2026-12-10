@@ -1,3 +1,3 @@
 import myname
 
-myname.myname("Tarzan")
+print(myname.myname("Tarzan"))
