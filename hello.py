@@ -1,1 +1,3 @@
-print("Hello, World!")
+import myname
+
+myname.myname("John")
